@@ -239,6 +239,12 @@
       "value": "669.483",
       "old_value": "669.359",
       "source": "5waihui.com"
+    },
+    {
+      "timestamp": "2026-12-23 23:46:29",
+      "value": "669.099",
+      "old_value": "669.483",
+      "source": "5waihui.com"
     }
   ],
   "农业银行_欧元": [
@@ -492,6 +498,12 @@
       "timestamp": "2026-12-23 16:11:09",
       "value": "713.733",
       "old_value": "715.070",
+      "source": "5waihui.com"
+    },
+    {
+      "timestamp": "2026-12-23 23:46:29",
+      "value": "712.489",
+      "old_value": "713.733",
       "source": "5waihui.com"
     }
   ],
@@ -2786,6 +2798,12 @@
       "timestamp": "2026-12-23 16:11:09",
       "value": "669.22",
       "old_value": "669.11",
+      "source": "5waihui.com"
+    },
+    {
+      "timestamp": "2026-12-23 23:46:29",
+      "value": "668.70",
+      "old_value": "669.22",
       "source": "5waihui.com"
     }
   ],
@@ -5854,6 +5872,12 @@
       "timestamp": "2026-12-23 16:11:09",
       "value": "713.14",
       "old_value": "714.67",
+      "source": "5waihui.com"
+    },
+    {
+      "timestamp": "2026-12-23 23:46:29",
+      "value": "712.80",
+      "old_value": "713.14",
       "source": "5waihui.com"
     }
   ],
@@ -10105,6 +10129,12 @@
       "value": "713.46",
       "old_value": "714.81",
       "source": "boc.cn"
+    },
+    {
+      "timestamp": "2026-12-23 23:46:29",
+      "value": "712.89",
+      "old_value": "713.46",
+      "source": "boc.cn"
     }
   ],
   "中国银行_美元": [
@@ -13364,6 +13394,12 @@
       "timestamp": "2026-12-23 16:11:09",
       "value": "669.52",
       "old_value": "669.59",
+      "source": "boc.cn"
+    },
+    {
+      "timestamp": "2026-12-23 23:46:29",
+      "value": "669.42",
+      "old_value": "669.52",
       "source": "boc.cn"
     }
   ]
