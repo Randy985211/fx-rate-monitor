@@ -293,6 +293,12 @@
       "value": "666.759",
       "old_value": "666.754",
       "source": "5waihui.com"
+    },
+    {
+      "timestamp": "2026-12-26 11:18:47",
+      "value": "666.963",
+      "old_value": "666.759",
+      "source": "5waihui.com"
     }
   ],
   "农业银行_欧元": [
@@ -600,6 +606,12 @@
       "timestamp": "2026-12-26 03:50:37",
       "value": "712.881",
       "old_value": "712.842",
+      "source": "5waihui.com"
+    },
+    {
+      "timestamp": "2026-12-26 11:18:47",
+      "value": "712.666",
+      "old_value": "712.881",
       "source": "5waihui.com"
     }
   ],
