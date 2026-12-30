@@ -10441,6 +10441,12 @@
       "value": "705.87",
       "old_value": "706.87",
       "source": "boc.cn"
+    },
+    {
+      "timestamp": "2026-12-30 17:58:49",
+      "value": "704.56",
+      "old_value": "705.87",
+      "source": "boc.cn"
     }
   ],
   "中国银行_美元": [
@@ -13790,6 +13796,12 @@
       "timestamp": "2026-12-30 10:51:18",
       "value": "665.42",
       "old_value": "666.09",
+      "source": "boc.cn"
+    },
+    {
+      "timestamp": "2026-12-30 17:58:49",
+      "value": "665.25",
+      "old_value": "665.42",
       "source": "boc.cn"
     }
   ]
