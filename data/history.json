@@ -13839,6 +13839,12 @@
       "value": "665.24",
       "old_value": "665.32",
       "source": "boc.cn"
+    },
+    {
+      "timestamp": "2026-12-31 18:44:30",
+      "value": "665.25",
+      "old_value": "665.24",
+      "source": "boc.cn"
     }
   ]
 }
